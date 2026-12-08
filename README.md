@@ -10,7 +10,7 @@ A sleek, dark-themed automotive gallery web page featuring a hero image carousel
 ## Tech Stack
 - **HTML5**
 - **CSS3 / Bootstrap 5**
-- **JavaScript (ES6+)**
+
 
 ## How to View
 1. Clone or download this repository:
