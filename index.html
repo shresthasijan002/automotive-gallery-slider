@@ -1,0 +1,133 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Bootstrap demo</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@6.0.0-alpha.2/dist/css/bootstrap.min.css" rel="stylesheet"
+        integrity="sha384-MKn5NWVBEuQXJE7TSKSgPUmMiSCmVTfCsR+VSSeQpHnoyJQZZFn/kBn+Ht5jZDPQ" crossorigin="anonymous">
+</head>
+
+<body>
+
+
+
+    <div class="container my-5 m-auto">
+        <div id="carouselExampleAutoplaying" class="carousel slide" data-bs-autoplay="true">
+            <div class="carousel-inner">
+                <div class="carousel-item active">
+                    <img src="https://images.unsplash.com/photo-1552519507-da3b142c6e3d?w=500&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=NHwxMjA3fDA%3D"
+                        class="d-block w-100 rounded-5 m-auto" alt="..." style="height:550px;width:auto;">
+                </div>
+                <div class="carousel-item">
+                    <img src="https://images.unsplash.com/photo-1583121274602-3e2820c69888?w=500&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=NHwxMjA3fDA%3D"
+                        class="d-block w-100 rounded-5 m-auto" alt="..." style="height:550px;width:auto;">
+                </div>
+                <div class="carousel-item">
+                    <img src="https://images.unsplash.com/photo-1603584173870-7f23fdae1b7a?w=500&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=NHwxMjA3fDA%3D"
+                        class="d-block w-100 rounded-5 m-auto" alt="..." style="height:550px;width:auto;">
+                </div>
+            </div>
+            <div class="d-flex justify-content-between align-items-center">
+                <div class="carousel-indicators">
+                    <button type="button" data-bs-target="#carouselExampleAutoplaying" data-bs-slide-to="0"
+                        class="active" aria-current="true" aria-label="Slide 1"></button>
+                    <button type="button" data-bs-target="#carouselExampleAutoplaying" data-bs-slide-to="1"
+                        aria-label="Slide 2"></button>
+                    <button type="button" data-bs-target="#carouselExampleAutoplaying" data-bs-slide-to="2"
+                        aria-label="Slide 3"></button>
+                </div>
+                <div>
+                    <button class="btn-icon btn-sm carousel-control-play-pause" type="button"
+                        data-bs-target="#carouselExampleAutoplaying" aria-label="Pause" data-bs-pause-label="Pause"
+                        data-bs-play-label="Play">
+                        <span class="carousel-icon-pause" aria-hidden="true"></span>
+                        <span class="carousel-icon-play" aria-hidden="true"></span>
+                    </button>
+                    <button class="btn-icon btn-sm" type="button" data-bs-target="#carouselExampleAutoplaying"
+                        data-bs-slide="prev">
+                        <span class="carousel-icon-prev" aria-hidden="true"></span>
+                        <span class="visually-hidden">Previous</span>
+                    </button>
+                    <button class="btn-icon btn-sm" type="button" data-bs-target="#carouselExampleAutoplaying"
+                        data-bs-slide="next">
+                        <span class="carousel-icon-next" aria-hidden="true"></span>
+                        <span class="visually-hidden">Next</span>
+                    </button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+
+    <div class="container">
+        <div class="row g-4">
+            <div class="col col-md-3 ">
+                <div class="card h-100" style="max-width: 320px">
+                    <img src="https://images.unsplash.com/photo-1494976388531-d1058494cdd8?w=500&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=NHwxMjA3fDA%3D"
+                        class="card-img-top" alt="...">
+                    <div class="card-body">
+                        <h4 class="card-title">Nissan</h4>
+                        <p class="card-text">Nissan Motor Co., Ltd. is a major Japanese automaker headquartered in
+                            Yokohama, Japan, known for building passenger cars, SUVs, trucks, sports cars, and electric
+                            vehicles
+                        </p>
+                        <a href="#" class="btn-solid theme-primary">Go somewhere</a>
+                    </div>
+                </div>
+            </div>
+
+            <div class="col col-md-3">
+                <div class="card h-100" style="max-width: 320px">
+                    <img src="https://images.unsplash.com/photo-1553440569-bcc63803a83d?w=500&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=NHwxMjA3fDA%3D"
+                        class="card-img-top" alt="...">
+                    <div class="card-body">
+                        <h4 class="card-title">Mercedes Benz</h4>
+                        <p class="card-text">Mercedes-Benz is a German luxury automaker headquartered in Stuttgart,
+                            known for pioneering automotive engineering, safety tech, and upscale cars and vans.
+                        </p>
+                        <a href="#" class="btn-solid theme-primary">Go somewhere</a>
+                    </div>
+                </div>
+            </div>
+
+            <div class="col col-md-3">
+                <div class="card h-100" style="max-width: 320px">
+                    <img src="https://plus.unsplash.com/premium_photo-1737182592549-0c83f93e2903?w=500&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=NHwxMjA3fDA%3D"
+                        class="card-img-top" alt="...">
+                    <div class="card-body">
+                        <h4 class="card-title">BMW</h4>
+                        <p class="card-text">German multinational manufacturer of luxury cars, motorcycles, and mobility
+                            services headquartered in Munich. </p>
+                        <a href="#" class="btn-solid theme-primary">Go somewhere</a>
+                    </div>
+                </div>
+            </div>
+
+            <div class="col col-md-3">
+                <div class="card h-100" style="max-width: 320px">
+                    <img src="https://images.unsplash.com/photo-1494905998402-395d579af36f?w=500&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=NHwxMjA3fDA%3D"
+                        class="card-img-top" alt="...">
+                    <div class="card-body">
+                        <h4 class="card-title">Dodge</h4>
+                        <p class="card-text">an American automobile brand founded by brothers John and Horace Dodge,
+                            best known for muscle cars, high-horsepower performance trims, and SUVs under Stellantis.
+                        </p>
+                        <a href="#" class="btn-solid theme-primary">Go somewhere</a>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+    </div>
+
+
+
+
+    <script type="module" src="https://cdn.jsdelivr.net/npm/bootstrap@6.0.0-alpha.2/dist/js/bootstrap.bundle.min.js"
+        integrity="sha384-+PW0IDVGGwmpaBQvcXY+W0BcpHpITFB3dSfSoGvDdHtLbrLpSbpGcvtQRM/BJpz+"
+        crossorigin="anonymous"></script>
+</body>
+
+</html>
